@@ -4,8 +4,8 @@
 [![rank](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/xomgenit/sol-tomorrow-cpi-call-makefun/rank.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
 [![reward](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/xomgenit/sol-tomorrow-cpi-call-makefun/reward.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
 
-One exact SOL/USD call for tomorrow: $58.70, driven by hot November CPI
-reviving January-hike bets and flushing leveraged longs through $60.
+One exact SOL/USD call for tomorrow: $65.40, driven by soft November CPI
+unwinding January-hike bets and squeezing shorts through $63.
 
 ## Run it
 
